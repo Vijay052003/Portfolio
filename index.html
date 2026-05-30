@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Vijay Naik — AI/ML</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@300;400;500;700&family=Barlow+Condensed:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<div class="scanlines"></div>
+
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-left">
+    <span class="nav-name">VN</span>
+    <span class="nav-sub">// AI·ML·DATA</span>
+  </div>
+  <div class="nav-right">
+    <a href="#work">WORK</a>
+    <a href="#exp">EXP</a>
+    <a href="#stack">SKILL</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-top">
+    <div class="hero-index">[ 00 ]</div>
+  </div>
+
+  <div class="hero-main">
+    <div class="hero-left">
+      <h1 class="hero-name">
+        <span class="name-row">MALOTH</span>
+        <span class="name-row italic">VIJAY</span>
+        <span class="name-row">NAIK<span class="name-accent">.</span></span>
+      </h1>
+    </div>
+    <div class="hero-right">
+      <div class="hero-badge">
+        <div class="badge-top">IIT BOMBAY</div>
+        <div class="badge-mid">B.Sc - CHEMISTRY</div>
+      </div>
+      <div class="hero-desc">
+        <p>Working on AI, distributed<br>systems & data infrastructure.</p>
+        <p class="hero-desc-sub">Multi-agent LLMs · Computer Vision<br>Data Infrastructure at Google/Amazon scale</p>
+      </div>
+    </div>
+  </div>
+
+    <div class="hero-scroll-hint">SCROLL ↓</div>
+</div>
+
+  <canvas id="heroCanvas" class="hero-canvas"></canvas>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span>LANGCHAIN</span><span>·</span>
+    <span>PYTORCH</span><span>·</span>
+    <span>GEMINI API</span><span>·</span>
+    <span>HUGGINGFACE</span><span>·</span>
+    <span>BIGQUERY</span><span>·</span>
+    <span>REDIS</span><span>·</span>
+    <span>FASTAPI</span><span>·</span>
+    <span>TENSORFLOW</span><span>·</span>
+    <span>SIAMESE NETWORKS</span><span>·</span>
+    <span>PYDANTIC</span><span>·</span>
+    <span>CELERY</span><span>·</span>
+    <span>LANGCHAIN</span><span>·</span>
+    <span>CREWAI</span><span>·</span>
+    <span>PYTORCH</span><span>·</span>
+    <span>GEMINI API</span><span>·</span>
+    <span>HUGGINGFACE</span><span>·</span>
+    <span>BIGQUERY</span><span>·</span>
+  </div>
+</div>
+
+<!-- EXPERIENCE -->
+<section class="section exp-section" id="exp">
+  <div class="section-label">[ 01 ] — EXPERIENCE</div>
+  <div class="exp-hero-text">WHERE I'VE<br><em>SHIPPED.</em></div>
+
+  <div class="exp-block">
+    <div class="exp-header">
+      <div class="exp-meta">
+        <span class="exp-no">01</span>
+        <span class="exp-period">OCT 2025 → MAR 2026</span>
+      </div>
+      <div class="exp-rec-badge">LETTER OF RECOMMENDATION</div>
+    </div>
+    <div class="exp-content">
+      <div class="exp-title-col">
+        <h2 class="exp-company">SKIPLA<br>PRIVATE<br>LIMITED</h2>
+        <div class="exp-role-tag">DATA SCIENTIST<br>INTERN</div>
+      </div>
+      <div class="exp-detail-col">
+        <div class="exp-item">
+          <div class="exp-item-no">—01</div>
+          <div class="exp-item-text">
+            <strong>Semantic Deduplication Engine</strong>
+            <p>Engineered end-to-end system combining SentenceTransformer embeddings with LLM-based verification. Systematically eliminated redundant training data, optimizing downstream compute cost.</p>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-item-no">—02</div>
+          <div class="exp-item-text">
+            <strong>Distributed Evaluation Pipeline</strong>
+            <p>Architected Redis + Celery + BigQuery pipeline enabling efficient distributed LLM evaluation at scale. Built for throughput, not just correctness.</p>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-item-no">—03</div>
+          <div class="exp-item-text">
+            <strong>STEM Datasets for Google & Amazon</strong>
+            <p>Curated high-quality datasets with expert rationales and structured reasoning chains. Directly fed production LLM training pipelines.</p>
+          </div>
+        </div>
+        <div class="exp-tech-row">
+          <span>SENTENCETRANSFORMERS</span><span>REDIS</span><span>CELERY</span><span>BIGQUERY</span><span>LLM EVAL</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section projects-section" id="work">
+  <div class="section-label">[ 02 ] — PROJECTS</div>
+  <div class="projects-header">WHAT I'VE<br><em>BUILT.</em></div>
+
+  <div class="projects-list">
+
+    <div class="proj-row" data-num="01">
+      <div class="proj-num">01</div>
+      <div class="proj-body">
+        <div class="proj-title-row">
+          <h3 class="proj-title">CONTRACT EXTRACTION<br>USING LLMs</h3>
+          <div class="proj-metrics">
+            <div class="pm"><div class="pm-val">100%</div><div class="pm-lbl">Accuracy</div></div>
+            <div class="pm"><div class="pm-val">40+</div><div class="pm-lbl">Page PDFs</div></div>
+          </div>
+        </div>
+        <p class="proj-desc">Built a multi-agent pipeline using CrewAI + Gemini API to automate legal contract analysis. Orchestrated specialised agent roles with structured task handoffs. A secondary auditor agent cross-validates every extracted entity against the source document before final output — achieving 100% accuracy on internal test sets with zero hallucinations. Handles 40+ page PDFs via smart chunking with pdfplumber. Enforces strict output structure via Pydantic schema validation for downstream production pipelines.</p>
+        <div class="proj-tags">
+          <span>CREWAI</span><span>GEMINI API</span><span>PYDANTIC</span><span>PDFPLUMBER</span><span>MULTI-AGENT</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-row" data-num="02">
+      <div class="proj-num">02</div>
+      <div class="proj-body">
+        <div class="proj-title-row">
+          <h3 class="proj-title">FACIAL RECOGNITION<br>SYSTEM</h3>
+          <div class="proj-metrics">
+            <div class="pm"><div class="pm-val">0.998</div><div class="pm-lbl">Recall</div></div>
+            <div class="pm"><div class="pm-val">0.997</div><div class="pm-lbl">Precision</div></div>
+          </div>
+        </div>
+        <p class="proj-desc">Designed a Siamese network with dual CNN branches that learns facial similarity via L1 embedding distance — trained end-to-end without a fixed class set, enabling true one-shot recognition. Curated balanced training data using webcam-captured anchor/positive pairs and LFW benchmark negatives. Implemented custom data augmentation to improve robustness across lighting and pose variations. Achieved production-grade metrics: Recall 0.998 / Precision 0.997 on held-out test set with near-zero false negatives.</p>
+        <div class="proj-tags">
+          <span>PYTORCH</span><span>SIAMESE NET</span><span>CNN</span><span>LFW DATASET</span><span>ONE-SHOT</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="proj-row" data-num="03">
+      <div class="proj-num">03</div>
+      <div class="proj-body">
+        <div class="proj-title-row">
+          <h3 class="proj-title">FLIGHT DELAY<br>PREDICTION</h3>
+          <div class="proj-metrics">
+            <div class="pm"><div class="pm-val">90%</div><div class="pm-lbl">Accuracy</div></div>
+            <div class="pm"><div class="pm-val">+22%</div><div class="pm-lbl">vs Baseline</div></div>
+          </div>
+        </div>
+        <p class="proj-desc">End-to-end flight delay prediction system built on 100K+ records. Applied comprehensive EDA, missing value imputation, and feature engineering — departure time encoding, route frequency, and carrier delay history — reducing model error by 15%. Trained and benchmarked Random Forest vs Gradient Boosting; selected GB for deployment achieving 90% accuracy and 22% improvement over baseline. Used cross-validation and learning curve analysis to detect and prevent overfitting — model generalises well across unseen test splits.</p>
+        <div class="proj-tags">
+          <span>SCIKIT-LEARN</span><span>GRADIENT BOOSTING</span><span>PANDAS</span><span>EDA</span><span>CROSS-VAL</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- STACK -->
+<section class="section stack-section" id="stack">
+  <div class="section-label">[ 03 ] — TECH STACK</div>
+  <div class="stack-header">THE<br><em>ARSENAL.</em></div>
+
+  <div class="stack-grid">
+    <div class="stack-col">
+      <div class="stack-col-title">// LLM & GENAI</div>
+      <div class="stack-items featured">
+        <div class="si">LangChain</div>
+        <div class="si">HuggingFace Transformers</div>
+        <div class="si">CrewAI</div>
+        <div class="si">Gemini API</div>
+        <div class="si">Pydantic</div>
+        <div class="si">pdfplumber</div>
+      </div>
+    </div>
+    <div class="stack-col">
+      <div class="stack-col-title">// ML FRAMEWORKS</div>
+      <div class="stack-items">
+        <div class="si">PyTorch</div>
+        <div class="si">TensorFlow / Keras</div>
+        <div class="si">Scikit-learn</div>
+        <div class="si">Pandas / NumPy</div>
+        <div class="si">Matplotlib / Seaborn</div>
+      </div>
+    </div>
+    <div class="stack-col">
+      <div class="stack-col-title">// INFRA & DATA</div>
+      <div class="stack-items">
+        <div class="si">BigQuery</div>
+        <div class="si">Redis</div>
+        <div class="si">Celery</div>
+        <div class="si">PostgreSQL / MongoDB</div>
+        <div class="si">FastAPI</div>
+      </div>
+    </div>
+    <div class="stack-col">
+      <div class="stack-col-title">// LANGUAGES</div>
+      <div class="stack-items">
+        <div class="si">Python</div>
+        <div class="si">SQL</div>
+        <div class="si">C++</div>
+        <div class="si">JavaScript</div>
+        <div class="si">HTML / CSS</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POR -->
+<section class="section lead-section">
+  <div class="section-label">[ 04 ] — POSITION OF RESPONSIBILITY</div>
+  <div class="lead-block">
+    <div class="lead-left">
+      <div class="lead-logo-box">
+        <div class="lead-logo-text">TelCA</div>
+        <div class="lead-logo-sub">IIT BOMBAY</div>
+      </div>
+      <div class="lead-org">Telugu Cultural<br>Association</div>
+      <div class="lead-role">OVERALL COORDINATOR</div>
+      <div class="lead-dates">JUN 2024 → JUL 2025</div>
+    </div>
+    <div class="lead-right">
+      <div class="lead-items">
+        <div class="lead-item">
+          <div class="lead-item-no">—01</div>
+          <div class="lead-item-text">
+            <strong>Team & Event Leadership</strong>
+            <p>Led a 40-member team to organise large-scale cultural events, driving 105% YoY growth in footfall — scaling from ~1,000 to 2,000+ attendees across annual fests.</p>
+          </div>
+        </div>
+        <div class="lead-item">
+          <div class="lead-item-no">—02</div>
+          <div class="lead-item-text">
+            <strong>Budget & Finance</strong>
+            <p>Managed a ₹3L annual budget with zero deficit. Secured ₹5L in sponsorships from 8+ corporate partners, including C-suite executives as keynote guests.</p>
+          </div>
+        </div>
+        <div class="lead-item">
+          <div class="lead-item-no">—03</div>
+          <div class="lead-item-text">
+            <strong>Institution Building</strong>
+            <p>Established NGO framework, launched 'Telugu Thoranam' and pioneered 'Rangastalam' & 'TFI’ to institutionalize TelCA's cultural 
+legacy. </p>
+          </div>
+        </div>
+      </div>
+      <div class="lead-stats-row">
+        <div class="lsr"><span class="lsr-v">105%</span><span class="lsr-l">YoY Growth</span></div>
+        <div class="lsr"><span class="lsr-v">40</span><span class="lsr-l">Team Members</span></div>
+        <div class="lsr"><span class="lsr-v">2K+</span><span class="lsr-l">Attendees</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <div class="section-label">[ 05 ] — CONTACT</div>
+  <div class="contact-main">
+    <div class="contact-headline">LET'S BUILD<br><em>SOMETHING.</em></div>
+    <div class="contact-right">
+      <p class="contact-note">Currently hunting for Data Scientist / AI-ML Engineer roles. If you're building something that matters — let's talk.</p>
+      <div class="contact-links">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vijaynk052003@gmail.com"
+   target="_blank"
+   class="clink">
+    <span class="clink-label">EMAIL</span>
+    <span class="clink-val">vijaynk052003@gmail.com →</span>
+</a>
+
+<a href="tel:+917842871029" class="clink">
+    <span class="clink-label">PHONE</span>
+    <span class="clink-val">+91 7842871029 →</span>
+</a>
+        <div class="clink">
+          <span class="clink-label">LOCATION</span>
+          <span class="clink-val">Hyderabad, India</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>© 2026 MALOTH VIJAY NAIK</span>
+  <span>AI/ML ENGINEER</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
